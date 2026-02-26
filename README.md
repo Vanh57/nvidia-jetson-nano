@@ -3,7 +3,7 @@
 ## Table of contents
 
 - [Overview](#overview)
-- [Features](#features)
+- [Features](#features) a
 - [Applications](#applications)
 - [Demo](#demo)
 - [Installation](#installation)
